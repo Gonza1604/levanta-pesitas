@@ -7,5 +7,5 @@
     );
 
     insert into serie(kilos, repeticiones, velocidad, inclinacion, minutos, id_ejercicio, id_sesion) values (
-    50, 6, null, null, null, 99, 99
+    50, 6, null, null, null, 1, 1
     );
