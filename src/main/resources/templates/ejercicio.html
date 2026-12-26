@@ -5,6 +5,20 @@
     <title>Ejercicios</title>
 </head>
 <body>
-<h1> hola</h1>
+<h1>Ejercicios registrados</h1>
+<a th:href="@{/ejercicio/nuevo}">Nuevo ejercicio</a>
+<br>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Tipo</th>
+        <th>Grupo muscular</th>
+    </tr>
+    <tr th:each="ejercicio: ${ejercicios}">
+        <td th:text="${ejercicio.nombre}"></td>
+        <td th:text="${ejercicio.tipo}"></td>
+        <td th:text="${ejercicio.grupoMuscular}"></td>
+    </tr>
+</table>
 </body>
 </html>

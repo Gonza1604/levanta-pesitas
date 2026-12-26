@@ -10,7 +10,15 @@
 </h1>
 <form th:action="@{/ejercicio}" method="post">
     <input type="text" name="nombre">
+    <select name="tipo" >
+        <option value="FUERZA">Fuerza</option>
+        <option value="CARDIO">Cardio</option>
+    </select>
+    <input type="text" name="grupoMuscular">
+    <br>
     <button type="submit">Guardar</button>
+    <button type="reset">Limpiar</button>
+    <a th:href="@{/ejercicio}">Volver</a>
 </form>
 </body>
 </html>
