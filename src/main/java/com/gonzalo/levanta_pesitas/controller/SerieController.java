@@ -20,4 +20,9 @@ public class SerieController {
     public String mostrarSerie(){
         return "serie";
     }
+
+    @GetMapping("/registrar")
+    public String registrarSerie(){
+        return "registrarSerie";
+    }
 }

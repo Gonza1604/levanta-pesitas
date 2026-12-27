@@ -1,5 +1,5 @@
     insert into ejercicio(nombre, tipo, grupo_muscular)values(
-    'press banca', 'fuerza', 'pecho'
+    'press banca', 'FUERZA', 'pecho'
     );
 
     insert into sesion(fecha, duracion_minutos) values(
