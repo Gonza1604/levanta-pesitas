@@ -5,6 +5,17 @@
     <title>Sesion</title>
 </head>
 <body>
-
+    <h1>Sesion</h1>
+    <br>
+    <table>
+        <tr>
+            <th>Fecha</th>
+            <th>Duracion</th>
+        </tr>
+        <tr th:each="sesion: ${sesions}">
+            <td th:text="${sesion.fecha}"></td>
+            <td th:text="${sesion.duracionMinutos}"></td>
+        </tr>
+    </table>
 </body>
 </html>

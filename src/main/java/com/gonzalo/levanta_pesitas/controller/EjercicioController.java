@@ -24,7 +24,12 @@ public class EjercicioController {
 
     }
 
-
+    @GetMapping
+    public String mostrarEjercicios(Model model){
+        List<Ejercicio> ejercicios = ejercicioService.listar();
+        model.addAttribute("ejercicios", ejercicios);
+        return "ejercicio";
+    }
 
     @GetMapping("/nuevo")
     public String mostrarFormulario() {
@@ -37,12 +42,7 @@ public class EjercicioController {
         return "redirect:/ejercicio";
     }
 
-    @GetMapping
-    public String mostrarEjercicios(Model model){
-        List<Ejercicio> ejercicios = ejercicioService.listar();
-        model.addAttribute("ejercicios", ejercicios);
-        return "ejercicio";
-    }
+
 }
 
 
